@@ -7,8 +7,8 @@ The implementation defined behaviour in RISC-V is near limitless, but only a sma
 Alasdair Armstrong is working on adding a native configuration system to the Sail language which will be a lot easier to use.
 
 * Move from using `sys_foo_enable()` style callbacks to Alasdair's new native config system, once implemented. [#495](../issues/495)
-* * Add flags for all the options that are currently hard-coded.
-* * * Clean up the organisation of the code & files so it makes sense. It's a bit of a tangled web at the moment.
+  * Add flags for all the options that are currently hard-coded.
+    * Clean up the organisation of the code & files so it makes sense. It's a bit of a tangled web at the moment.
 * Fix misaligned accesses and add options for common behaviours. [#49](../issues/49)
 * Add extensions for the (un)privileged spec versions. [#319](../issues/319)
 
@@ -18,11 +18,11 @@ Currently the code is not tested at all well. There's just a very old version of
 
 * Switch to native Sail project file. [#572](../issues/572)
 * Add callbacks for state change events. [#494](../issues/494)
-* * Make RVFI a runtime option. [#642](../issues/642)
-* * * Switch to CMake. [#551](../issues/551), [#647](../issues/647)
-* * * * Add Sail unit tests.
-* * * * Test against the ACTs. [#481](../issues/481)
-* * * * Test against a recent version of riscv-tests. See [#114](../issues/114)
+  * Make RVFI a runtime option. [#642](../issues/642)
+    * Switch to CMake. [#551](../issues/551), [#647](../issues/647)
+      * Add Sail unit tests.
+      * Test against the ACTs. [#481](../issues/481)
+      * Test against a recent version of riscv-tests. See [#114](../issues/114)
 
 ## Extensions
 
@@ -36,6 +36,6 @@ The two biggest missing pieces are Hypervisor and Vector Crypto. There are a num
 Currently the only programmatic verification interface is RVFI-DII, but it only works over TCP and is quite limited. The goal is to expose a library interface, and a machine readable execution log.
 
 * Add callbacks for state change events. [#494](../issues/494)
-* * Add C++ library interface for instantiating the model, stepping it, and retreiving state change events.
-* * Add support for logging state changes to a machine readable (e.g. Protobuf) file. [#545](../issues/545)
-* * Add RVVI support.
+  * Add C++ library interface for instantiating the model, stepping it, and retreiving state change events.
+  * Add support for logging state changes to a machine readable (e.g. Protobuf) file. [#545](../issues/545)
+  * Add RVVI support.
