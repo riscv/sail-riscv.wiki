@@ -29,6 +29,7 @@ Currently the code is not tested at all well. There's just a very old version of
 The two biggest missing pieces are Hypervisor and Vector Crypto. There are a number of smaller extensions that are missing too.
 
 * Add support for Hypervisor. [#612](../issues/612)
+* Add support for Vector Crypto. [#234](../issues/234) [#235](../issues/235) [#236](../issues/236) [#241](../issues/241) [#245](../issues/245) [#248](../issues/248) 
 * Add support for all the other extensions.
 
 ## Verification Interface
