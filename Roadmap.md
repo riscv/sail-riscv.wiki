@@ -21,7 +21,7 @@ Currently the code is not tested at all well. There's just a very old version of
   * Make RVFI a runtime option. [#642](../issues/642)
     * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
       * Add Sail unit tests.
-      * Test against the ACTs. [#481](../issues/481)
+      * ~~Test against the ACTs. [#481](../issues/481)~~ (testing is being done in the riscv-arch-test repo; not duplicating here)
       * Test against a recent version of riscv-tests. See [#114](../issues/114)
 
 ## Extensions
@@ -39,4 +39,4 @@ Currently the only programmatic verification interface is RVFI-DII, but it only 
 * Add callbacks for state change events. [#494](../issues/494)
   * Add C++ library interface for instantiating the model, stepping it, and retreiving state change events.
   * Add support for logging state changes to a machine readable (e.g. Protobuf) file. [#545](../issues/545)
-  * Add RVVI support.
+  * Add RVVI API support.
