@@ -19,7 +19,7 @@ Currently the code is not tested at all well. There's just a very old version of
 * Switch to native Sail project file. [#572](../issues/572)
 * Add callbacks for state change events. [#494](../issues/494)
   * Make RVFI a runtime option. [#642](../issues/642)
-    * Switch to CMake. [#551](../issues/551), [#647](../issues/647)
+    * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
       * Add Sail unit tests.
       * Test against the ACTs. [#481](../issues/481)
       * Test against a recent version of riscv-tests. See [#114](../issues/114)
