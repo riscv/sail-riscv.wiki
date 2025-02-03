@@ -32,7 +32,7 @@ The two biggest missing pieces are Hypervisor and Vector Crypto. There are a num
 * Add support for Vector Crypto. [#234](../issues/234) [#235](../issues/235) [#236](../issues/236) [#241](../issues/241) [#245](../issues/245) [#248](../issues/248) 
 * Add support for all the other extensions. [PRs are tagged with the `extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension)
 
-See [Extensions Roadmap](Extensions-Roadmap) for the full details.
+See [Extension Roadmap](Extension-Roadmap) for the full details.
 
 ## Verification Interface
 
