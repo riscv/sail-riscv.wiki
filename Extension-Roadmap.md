@@ -9,4 +9,41 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | H | PR in Review | [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
+| Sm1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
+| Ss1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
+| Ss1p12 |  |  |  |
+| Sscofpmf |  |  |  |
+| Ssnpm | PR in Review |  |  |
+| Sstc |  |  |  |
+| Supm | PR in Review |  |  |
+| Svnapot | PR in Review |  |  |
+| Svpbmt | PR in Review |  |  |
+| Zama16b |  |  |  |
+| Zic64b |  |  |  |
+| Zcmop | PR in Review |  |  |
+| Zicbop |  |  |  |
+| Zicntr | PR in Review |  |  |
+| Zihintntl |  |  |  |
+| Zihintpause |  |  |  |
+| Zimop | PR in Review |  |  |
+| Zvbb | PR in Review |  |  |
+| Zvfhmin | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
+
+
+##### Optional Extensions
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Sdext |  |  |  |
+| Sdtrig | PR in Review |  |  |
+| Smstateen | PR in Review |  |  |
+| Sspm | PR in Review |  |  |
+| Sv57 | PR in Review | [Tim Hutt](https://github.com/Timmmm) | [#637](https://github.com/riscv/sail-riscv/pull/637) |
+| Zacas | PR in Review |  |  |
+| Zawrs | PR in Review |  |  |
+| Zfbfmin | PR in Review |  |  |
+| Zvbc | PR in Review |  |  |
+| Zvfbfmin | PR in Review |  |  |
+| Zvfbfwma | PR in Review |  |  |
+| Zvfh | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
+| Zvkb | PR in Review |  |  |
 
