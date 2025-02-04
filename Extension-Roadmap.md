@@ -20,7 +20,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zama16b |  |  |  |
 | Zic64b |  |  |  |
 | Zcmop | PR in Review |  |  |
-| Zicbop |  |  |  |
+| Zicbop | PR, but these are just nop hints so it isn't needed |  | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zicntr | PR in Review |  |  |
 | Zihintntl |  |  |  |
 | Zihintpause |  |  |  |
