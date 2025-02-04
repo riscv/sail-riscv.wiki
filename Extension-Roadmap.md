@@ -14,7 +14,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Ss1p12 |  |  |  |
 | Sscofpmf | PR in Review | [Tim Hutt](https://github.com/Timmmm) | [#706](https://github.com/riscv/sail-riscv/pull/706) |
 | Ssnpm | PR in Review |  |  |
-| Sstc |  |  |  |
 | Supm | PR in Review |  |  |
 | Svnapot | PR in Review |  |  |
 | Svpbmt | PR in Review |  |  |
