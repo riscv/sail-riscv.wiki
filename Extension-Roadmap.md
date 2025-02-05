@@ -21,7 +21,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zic64b |  |  |  |
 | Zcmop | PR in Review |  |  |
 | Zicbop | PR, but these are just nop hints so it isn't needed (potentially useful for assembly) |  | [#538](https://github.com/riscv/sail-riscv/pull/538) |
-| Zicntr | PR in Review (Not sure what PR this is referring to. As far as I know Zicntr is fully supported) |  |  |
 | Zihintntl |  |  |  |
 | Zihintpause |  |  |  |
 | Zimop | PR in Review |  |  |
