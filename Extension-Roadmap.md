@@ -19,11 +19,11 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Zama16b | PR in Review | [Alasdair Armstrong](https://github.com/Alasdair) | [#467](https://github.com/riscv/sail-riscv/pull/467) |
 | Zic64b |  |  |  |
-| Zcmop | PR in Review |  |  |
+| Zcmop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zicbop | PR, but these are just nop hints so it isn't needed (potentially useful for assembly) |  | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zihintntl | Just hints, so no support required. |  |  |
 | Zihintpause | Just hints, so no support required. |  |  |
-| Zimop | PR in Review |  |  |
+| Zimop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zvbb | PR in Review | [Guan Jian](https://github.com/rez5427) | [#558](https://github.com/riscv/sail-riscv/pull/558) |
 | Zvfhmin | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
 
