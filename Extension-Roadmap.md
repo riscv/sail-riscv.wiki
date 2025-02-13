@@ -35,7 +35,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
 | Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
 | Sspm | PR in Review |  | [#454](https://github.com/riscv/sail-riscv/pull/454)
-| Sv57 | PR in Review | [Tim Hutt](https://github.com/Timmmm) | [#637](https://github.com/riscv/sail-riscv/pull/637) |
 | Zacas | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#285](https://github.com/riscv/sail-riscv/pull/285) |
 | Zawrs | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
 | Zfbfmin | PR in Review |  |  |
