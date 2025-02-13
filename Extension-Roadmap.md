@@ -12,7 +12,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Sm1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
 | Ss1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
 | Ss1p12 |  |  |  |
-| Sscofpmf | PR in Review | [Tim Hutt](https://github.com/Timmmm) | [#706](https://github.com/riscv/sail-riscv/pull/706) |
 | Ssnpm | PR in Review |  | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Supm | PR in Review |  | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
