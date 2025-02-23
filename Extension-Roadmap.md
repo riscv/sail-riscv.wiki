@@ -23,7 +23,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zimop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zcmop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
-| Zvbb | See Vector Crypto Extensions | | |
+| Zvbb | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
 | Zvfhmin | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
 
 
@@ -37,12 +37,12 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zacas | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#285](https://github.com/riscv/sail-riscv/pull/285) |
 | Zawrs | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
 | Zfbfmin | PR in Review |  |  |
-| Zvbc | See Vector Crypto Extensions | | |
+| Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
 | Zvfbfmin | PR in Review |  |  |
 | Zvfbfwma | PR in Review |  |  |
 | Zvfh | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
-| Zvkng | See Vector Crypto Extensions | | |
-| Zvksg | See Vector Crypto Extensions | | |
+| Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
+| Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
 
 
 ### Other Unprivileged Extensions
