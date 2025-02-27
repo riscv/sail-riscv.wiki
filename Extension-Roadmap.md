@@ -33,9 +33,10 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Sdext |  |  |  |
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
 | Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
-| Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454)
+| Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
+| Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Zacas | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#285](https://github.com/riscv/sail-riscv/pull/285) |
-| Zawrs | PR in Review | [Ved Shanbhogue, Prashanth Mundkur](https://github.com/ved-rivos) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
+| Zawrs | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [Prashanth Mundkur](https://github.com/pmundkur) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
 | Zfbfmin | PR in Review |  |  |
 | Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
 | Zvfbfmin | PR in Review |  |  |
