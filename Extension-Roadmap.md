@@ -76,5 +76,5 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zilsd |  |  |  |
 | Zclsd |  |  |  |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
-| Zcmt |  |  |  |
+| Zcmt | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#757](https://github.com/riscv/sail-riscv/pull/757) |
 | Zhinxmin | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#753](https://github.com/riscv/sail-riscv/pull/753) |
