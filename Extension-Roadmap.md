@@ -8,15 +8,16 @@ The following extensions are included in the RVA23 Profile but have not yet been
 
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| H | PR in Review | [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
+| H/Sha | PR in Review | [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
 | Sm1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
 | Ss1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
-| Ss1p12 |  |  |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
+| Ssstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
+| Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
-| Zama16b | PR in Review | [Alasdair Armstrong](https://github.com/Alasdair) | [#467](https://github.com/riscv/sail-riscv/pull/467) |
+| Zawrs | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [Prashanth Mundkur](https://github.com/pmundkur) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
 | Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zihintntl | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
@@ -30,14 +31,14 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ##### Optional Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Sdext |  |  |  |
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
-| Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Zacas | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#285](https://github.com/riscv/sail-riscv/pull/285) |
-| Zawrs | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [Prashanth Mundkur](https://github.com/pmundkur) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
+| Zama16b | PR in Review | [Alasdair Armstrong](https://github.com/Alasdair) | [#467](https://github.com/riscv/sail-riscv/pull/467) |
 | Zfbfmin | PR in Review |  |  |
+| Zicfilp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
+| Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
 | Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
 | Zvfbfmin | PR in Review |  |  |
 | Zvfbfwma | PR in Review |  |  |
@@ -71,10 +72,17 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | E | Several PRs in Review | [Nathaniel Wesley Filardo](https://github.com/nwf) | [#646](https://github.com/riscv/sail-riscv/pull/646) |
-| Zicfilp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
-| Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
 | Zilsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
 | Zcmt | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#757](https://github.com/riscv/sail-riscv/pull/757) |
 | Zhinxmin | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#753](https://github.com/riscv/sail-riscv/pull/753) |
+
+
+### Other Privileged Extensions
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Sdext |  |  |  |
+| Sm1p12 |  |  |  |
+| Ss1p12 |  |  |  |
+| Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
