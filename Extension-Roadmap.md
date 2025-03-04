@@ -24,7 +24,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zimop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zcmop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
-| Zvbb | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
+| Zvbb | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvfhmin | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
 
 
@@ -39,12 +39,12 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zfbfmin | PR in Review |  |  |
 | Zicfilp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
 | Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
-| Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
+| Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvfbfmin | PR in Review |  |  |
 | Zvfbfwma | PR in Review |  |  |
 | Zvfh | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
-| Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
-| Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | | |
+| Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
+| Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
 
 ### Other Unprivileged Extensions
@@ -86,3 +86,12 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Sm1p12 |  |  |  |
 | Ss1p12 |  |  |  |
 | Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
+| S(m/s)csrind |  |  |  |
+| Smepmp |  |  |  |
+| Smcntrpmf |  |  |  |
+| Smrnmi |  |  |  |
+| Smcdeleg |  |  |  |
+| Smdbltrp |  |  |  |
+| Smctr |  |  |  |
+| Ssqosid |  |  |  |
+| Ssdbltrp |  |  |  |
