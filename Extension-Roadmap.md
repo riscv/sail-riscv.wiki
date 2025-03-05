@@ -1,22 +1,13 @@
 This page lists extensions that are not yet supported. See [the README](https://github.com/riscv/sail-riscv?tab=readme-ov-file#the-sail-specification-currently-captures-the-following-isa-extensions-and-features) for supported extensions.
 
-### RVA23 Profile Extensions
+## RVA23 Profile Extensions
 
 The following extensions are included in the RVA23 Profile but have not yet been merged into the RISC-V Sail Model
 
-##### Mandatory Extensions
-
+### Mandatory Extensions
+##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| H/Sha | PR in Review | [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
-| Sm1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
-| Ss1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
-| Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Ssstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
-| Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
-| Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
-| Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Zawrs | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [Prashanth Mundkur](https://github.com/pmundkur) | [#398](https://github.com/riscv/sail-riscv/pull/398) |
 | Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
@@ -24,32 +15,49 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zimop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zcmop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
-| Zvbb | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvfhmin | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
+| Zvbb | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
+##### Privileged Extensions
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| H/Sha | PR in Review | [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
+| Sm1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
+| Ss1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
+| Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
+| Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
+| Ssstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
+| Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
+| Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
+| Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 
-##### Optional Extensions
+### Optional Extensions
+##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
+
+##### Unprivileged Extensions
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Zicfilp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
+| Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
 | Zacas | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#285](https://github.com/riscv/sail-riscv/pull/285) |
 | Zama16b | PR in Review | [Alasdair Armstrong](https://github.com/Alasdair) | [#467](https://github.com/riscv/sail-riscv/pull/467) |
 | Zfbfmin | PR in Review |  |  |
-| Zicfilp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
-| Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
-| Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvfbfmin | PR in Review |  |  |
 | Zvfbfwma | PR in Review |  |  |
 | Zvfh | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
+| Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
 
-### Other Unprivileged Extensions
+## Other Unprivileged Extensions
 
-##### Vector Crypto Extensions
+### Vector Crypto Extensions
 | Extension | Status | Developer | PR/Issue |
 | ----------| ----- | -----| --- |
 | Zvbb | PR in Review | [Guan Jian](https://github.com/rez5427) | [#558](https://github.com/riscv/sail-riscv/pull/558) |
@@ -68,7 +76,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvksg | Zvks + Zvkg | x | x |
 | Zvkt | Probably not relevant to the Sail model | | |
 
-##### Miscellaneous
+### Miscellaneous
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | E | Several PRs in Review | [Nathaniel Wesley Filardo](https://github.com/nwf) | [#646](https://github.com/riscv/sail-riscv/pull/646) |
@@ -79,20 +87,29 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zhinxmin | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#753](https://github.com/riscv/sail-riscv/pull/753) |
 
 
-### Other Privileged Extensions
+## Other Privileged Extensions
+### Machine Mode
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Sm1p12 |  |  |  |
+| Smcdeleg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
+| Smcntrpmf | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#265](https://github.com/riscv/sail-riscv/pull/265) |
+| Smcsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
+| Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
+| Smdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
+| Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
+| Smrnmi |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
+| Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
+
+### Supervisor Mode
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Ss1p12 |  |  |  |
+| Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
+| Ssdbltrp |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
+| Ssqosid |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#379](https://github.com/riscv/sail-riscv/pull/379) |
+
+### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Sdext |  |  |  |
-| Sm1p12 |  |  |  |
-| Ss1p12 |  |  |  |
-| Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
-| Smcsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
-| Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
-| Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
-| Smcntrpmf | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#265](https://github.com/riscv/sail-riscv/pull/265) |
-| Smrnmi |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
-| Smcdeleg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
-| Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
-| Smdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
-| Ssdbltrp |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
-| Ssqosid |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#379](https://github.com/riscv/sail-riscv/pull/379) |
