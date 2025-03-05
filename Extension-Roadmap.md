@@ -60,12 +60,12 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvknh(ab) | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro) | [#235](https://github.com/riscv/sail-riscv/pull/235) |
 | Zvksed | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro)  | [#245](https://github.com/riscv/sail-riscv/pull/245) |
 | Zvksh | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro) | [#248](https://github.com/riscv/sail-riscv/pull/248) |
-| Zvkn | Zvkned + Zvknhb + Zvkb + Zvkt | | |
-| Zvknc | Zvkn + Zvbc | | |
-| Zvkng | Zvkn + Zvkg | | |
-| Zvks | Zvksed + Zvksh + Zvkb + Zvkt | | |
-| Zvksc | Zvks + Zvbc | | |
-| Zvksg | Zvks + Zvkg | | |
+| Zvkn | Zvkned + Zvknhb + Zvkb + Zvkt | x | x |
+| Zvknc | Zvkn + Zvbc | x | x |
+| Zvkng | Zvkn + Zvkg | x | x |
+| Zvks | Zvksed + Zvksh + Zvkb + Zvkt | x | x |
+| Zvksc | Zvks + Zvbc | x | x |
+| Zvksg | Zvks + Zvkg | x | x |
 | Zvkt | | | |
 
 ##### Miscellaneous
@@ -86,12 +86,13 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Sm1p12 |  |  |  |
 | Ss1p12 |  |  |  |
 | Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
-| S(m/s)csrind |  |  |  |
-| Smepmp |  |  |  |
-| Smcntrpmf |  |  |  |
-| Smrnmi |  |  |  |
-| Smcdeleg |  |  |  |
-| Smdbltrp |  |  |  |
-| Smctr |  |  |  |
-| Ssqosid |  |  |  |
-| Ssdbltrp |  |  |  |
+| Smcsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
+| Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
+| Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
+| Smcntrpmf | PR in Review | [Andrew de los Reyes](https://github.com/riscv/sail-riscv/pull/369) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
+| Smrnmi |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
+| Smcdeleg | PR in Review | [Andrew de los Reyes](https://github.com/riscv/sail-riscv/pull/369) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
+| Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
+| Smdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
+| Ssdbltrp |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
+| Ssqosid |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#379](https://github.com/riscv/sail-riscv/pull/379) |
