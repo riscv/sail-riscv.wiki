@@ -66,7 +66,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvks | Zvksed + Zvksh + Zvkb + Zvkt | x | x |
 | Zvksc | Zvks + Zvbc | x | x |
 | Zvksg | Zvks + Zvkg | x | x |
-| Zvkt | | | |
+| Zvkt | Probably not relevant to the Sail model | | |
 
 ##### Miscellaneous
 | Extension | Status | Developer | PR/Issue |
