@@ -89,9 +89,9 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Smcsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
 | Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
 | Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
-| Smcntrpmf | PR in Review | [Andrew de los Reyes](https://github.com/riscv/sail-riscv/pull/369) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
+| Smcntrpmf | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#265](https://github.com/riscv/sail-riscv/pull/265) |
 | Smrnmi |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
-| Smcdeleg | PR in Review | [Andrew de los Reyes](https://github.com/riscv/sail-riscv/pull/369) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
+| Smcdeleg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
 | Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
 | Smdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
 | Ssdbltrp |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
