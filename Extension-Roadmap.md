@@ -1,4 +1,4 @@
-This page lists extensions that are not yet supported. See [the README](https://github.com/riscv/sail-riscv?tab=readme-ov-file#the-sail-specification-currently-captures-the-following-isa-extensions-and-features) for supported extensions.
+This page lists extensions and other features that are not yet supported. See [the README](https://github.com/riscv/sail-riscv?tab=readme-ov-file#the-sail-specification-currently-captures-the-following-isa-extensions-and-features) for supported extensions.
 
 ## RVA23 Profile Extensions
 
@@ -112,11 +112,20 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Ssaia |  |  |  |
 | Ssccfg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
 | Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
-| Ssdbltrp |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
+| Ssdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Ssqosid |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#379](https://github.com/riscv/sail-riscv/pull/379) |
+| Ssqosid | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#379](https://github.com/riscv/sail-riscv/pull/379) |
 
 ### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Sdext |  |  |  |
+
+
+## Other Features (Not Extension Specific)
+### Machine Mode
+| Feature | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Big Endian | PR in Review | [Muhammad Hammad Bashir](https://github.com/MuhammadHammad001) | [#751](https://github.com/riscv/sail-riscv/pull/751) |
+| Mutable XLEN |  |  |  |
+| PMAs |  |  |  |
