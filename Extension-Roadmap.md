@@ -123,7 +123,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 
 
 ## Other Features (Not Extension Specific)
-### Machine Mode
 | Feature | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Big Endian | PR in Review | [Muhammad Hammad Bashir](https://github.com/MuhammadHammad001) | [#751](https://github.com/riscv/sail-riscv/pull/751) |
