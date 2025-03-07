@@ -119,7 +119,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Sdext |  |  |  |
+| Sdext | Developing | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 
 
 ## Other Features (Not Extension Specific)
