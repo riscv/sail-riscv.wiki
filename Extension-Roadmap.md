@@ -27,19 +27,11 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Ssstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
-| Ssstrict |  |  |  |
 | Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 
 ### Optional Extensions
-##### Privileged Extensions
-| Extension | Status | Developer | PR/Issue |
-| :--------- | :--------: | :---------------------- | :------: |
-| Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
-| Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
-
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
@@ -54,6 +46,14 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
+
+##### Privileged Extensions
+| Extension | Status | Developer | PR/Issue |
+| :--------- | :--------: | :---------------------- | :------: |
+| Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
+| Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
+| Ssstrict |  |  |  |
+| Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 
 
 ## Other Unprivileged Extensions
