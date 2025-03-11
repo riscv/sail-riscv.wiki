@@ -15,7 +15,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zimop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zcmop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
-| Zvfhmin | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
+| Zvfhmin | PR in Review | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
 | Zvbb | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
 ##### Privileged Extensions
@@ -42,7 +42,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zfbfmin | PR in Review |  |  |
 | Zvfbfmin | PR in Review |  |  |
 | Zvfbfwma | PR in Review |  |  |
-| Zvfh | Developing | [Wenyu Huang](https://github.com/wwwwwwOwO) |  |
+| Zvfh | PR in Review | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
 | Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
