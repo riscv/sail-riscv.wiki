@@ -61,9 +61,9 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ### Vector Crypto Extensions
 | Extension | Status | Developer | PR/Issue |
 | ----------| ----- | -----| --- |
-| Zvbb | PR in Review | [Guan Jian](https://github.com/rez5427) | [#558](https://github.com/riscv/sail-riscv/pull/558) |
+| Zvbb | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#790](https://github.com/riscv/sail-riscv/pull/790) |
 | Zvbc | PR in Review | [Guan Jian](https://github.com/rez5427) | [#550](https://github.com/riscv/sail-riscv/pull/550) |
-| Zvkb | Developing | [Charalampos Mitrodimas](https://github.com/charmitro), [Mingzhu Yan](https://github.com/trdthg) | [#236](https://github.com/riscv/sail-riscv/pull/236) |
+| Zvkb | Developing | [Charalampos Mitrodimas](https://github.com/charmitro), [Mingzhu Yan](https://github.com/trdthg), [Nadime Barhoumi](https://github.com/nadime15) | [#790](https://github.com/riscv/sail-riscv/pull/790) |
 | Zvkg | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro) | [#241](https://github.com/riscv/sail-riscv/pull/241) |
 | Zvkned | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro), [@KotorinMinami](https://github.com/KotorinMinami)| [#752](https://github.com/riscv/sail-riscv/pull/752) |
 | Zvknh(ab) | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro) | [#235](https://github.com/riscv/sail-riscv/pull/235) |
