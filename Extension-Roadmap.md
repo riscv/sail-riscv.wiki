@@ -61,7 +61,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | ----------| ----- | -----| --- |
 | Zvbc | PR in Review | [Guan Jian](https://github.com/rez5427) | [#550](https://github.com/riscv/sail-riscv/pull/550) |
-| Zvkg | PR in Review | [](https://github.com/nadime15) | [#241](https://github.com/riscv/sail-riscv/pull/241) |
+| Zvkg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#241](https://github.com/riscv/sail-riscv/pull/241) |
 | Zvkned | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro), [@KotorinMinami](https://github.com/KotorinMinami)| [#752](https://github.com/riscv/sail-riscv/pull/752) |
 | Zvknh(ab) | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#235](https://github.com/riscv/sail-riscv/pull/235) |
 | Zvksed | PR in Review | [Nadime Barhoumi](https://github.com/nadime15)  | [#245](https://github.com/riscv/sail-riscv/pull/245) |
