@@ -40,7 +40,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvfbfmin | Not Started |  |  |
 | Zvfbfwma | Not Started |  |  |
 | Zvfh | PR in Review | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
-| Zvbc | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
@@ -58,7 +57,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ### Vector Crypto Extensions
 | Extension | Status | Developer | PR/Issue |
 | ----------| ----- | -----| --- |
-| Zvbc | PR in Review | [Guan Jian](https://github.com/rez5427) | [#550](https://github.com/riscv/sail-riscv/pull/550) |
 | Zvkg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#819](https://github.com/riscv/sail-riscv/pull/819) |
 | Zvkned | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro), [@KotorinMinami](https://github.com/KotorinMinami)| [#752](https://github.com/riscv/sail-riscv/pull/752) |
 | Zvknh(ab) | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#235](https://github.com/riscv/sail-riscv/pull/235) |
