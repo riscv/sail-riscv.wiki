@@ -13,8 +13,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zihintntl | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
-| Zimop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
-| Zcmop | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#723](https://github.com/riscv/sail-riscv/pull/723) |
 | Zvfhmin | PR in Review | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
 
 ##### Privileged Extensions
@@ -61,7 +59,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | ----------| ----- | -----| --- |
 | Zvbc | PR in Review | [Guan Jian](https://github.com/rez5427) | [#550](https://github.com/riscv/sail-riscv/pull/550) |
-| Zvkg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#241](https://github.com/riscv/sail-riscv/pull/241) |
+| Zvkg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#819](https://github.com/riscv/sail-riscv/pull/819) |
 | Zvkned | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro), [@KotorinMinami](https://github.com/KotorinMinami)| [#752](https://github.com/riscv/sail-riscv/pull/752) |
 | Zvknh(ab) | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#235](https://github.com/riscv/sail-riscv/pull/235) |
 | Zvksed | PR in Review | [Nadime Barhoumi](https://github.com/nadime15)  | [#245](https://github.com/riscv/sail-riscv/pull/245) |
