@@ -59,7 +59,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | ----------| ----- | -----| --- |
 | Zvkg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#819](https://github.com/riscv/sail-riscv/pull/819) |
 | Zvkned | PR in Review | [Charalampos Mitrodimas](https://github.com/charmitro), [@KotorinMinami](https://github.com/KotorinMinami)| [#752](https://github.com/riscv/sail-riscv/pull/752) |
-| Zvknh(ab) | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#235](https://github.com/riscv/sail-riscv/pull/235) |
+| Zvknh(ab) | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#843](https://github.com/riscv/sail-riscv/pull/843) |
 | Zvksed | PR in Review | [Nadime Barhoumi](https://github.com/nadime15)  | [#245](https://github.com/riscv/sail-riscv/pull/245) |
 | Zvksh | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#248](https://github.com/riscv/sail-riscv/pull/248) |
 | Zvkn | Zvkned + Zvknhb + Zvkb + Zvkt | x | x |
