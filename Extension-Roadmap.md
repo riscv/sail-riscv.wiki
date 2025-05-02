@@ -19,11 +19,11 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | H/Sha | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur), [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
-| Sm1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
-| Ss1p13 | Developing | [Bill McSpadden](https://github.com/billmcspadden-riscv) |  |
+| Sm1p13 |  |  |  |
+| Ss1p13 |  |  |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Ssstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
+| Ssstateen | PR in Review | [Nadime Barhoumi](https://github.com/nadime15), [MingZhu Yan](https://github.com/trdthg) | [#910](https://github.com/riscv/sail-riscv/pull/910) |
 | Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
@@ -92,8 +92,8 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
 | Smmpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
 | Smnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Smrnmi |  PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
-| Smstateen | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#694](https://github.com/riscv/sail-riscv/pull/694) |
+| Smrnmi | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
+| Smstateen | PR in Review | [Nadime Barhoumi](https://github.com/nadime15), [MingZhu Yan](https://github.com/trdthg) | [#910](https://github.com/riscv/sail-riscv/pull/910) |
 
 ### Supervisor Mode
 | Extension | Status | Developer | PR/Issue |
@@ -117,4 +117,4 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | :--------- | :--------: | :---------------------- | :------: |
 | Big Endian | PR in Review | [Muhammad Hammad Bashir](https://github.com/MuhammadHammad001) | [#751](https://github.com/riscv/sail-riscv/pull/751) |
 | Mutable XLEN |  |  |  |
-| PMAs |  |  |  |
+| PMAs | PR in Review | [Tim Hutt](https://github.com/Timmmm) | [#866](https://github.com/riscv/sail-riscv/pull/866) |
