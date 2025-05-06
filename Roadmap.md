@@ -34,7 +34,7 @@ See [Extension Roadmap](Extension-Roadmap) for the full details.
 
 Currently the only programmatic verification interface is RVFI-DII, but it only works over TCP and is quite limited. The goal is to expose a library interface, and a machine readable execution log.
 
-* Add callbacks for state change events. [#494](../issues/494)
+* ~~Add callbacks for state change events. [#494](../issues/494)~~
   * Add C++ library interface for instantiating the model, stepping it, and retreiving state change events.
   * Add support for logging state changes to a machine readable (e.g. Protobuf) file. [#545](../issues/545)
   * Add RVVI API support.
