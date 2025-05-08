@@ -9,7 +9,7 @@ Alasdair Armstrong is working on adding a native configuration system to the Sai
 * ~~Move from using `sys_foo_enable()` style callbacks to Alasdair's new native config system, once implemented. [#495](../issues/495)~~
   * ~~Add flags for all the options that are currently hard-coded.~~
     * Clean up the organisation of the code & files so it makes sense. It's a bit of a tangled web at the moment.
-* Fix misaligned accesses and add options for common behaviours. [#49](../issues/49)
+* ~~Fix misaligned accesses and add options for common behaviours. [#49](../issues/49)~~
 * Add extensions for the (un)privileged spec versions. [#319](../issues/319)
 
 ## Testing & Infrastructure
