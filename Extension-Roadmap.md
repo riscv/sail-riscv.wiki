@@ -34,7 +34,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zicfilp | PR in Review, waiting on module system | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
 | Zicfiss | PR in Review, waiting on module system | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
 | Zacas | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#285](https://github.com/riscv/sail-riscv/pull/285) |
-| Zama16b | PR in Review | [Alasdair Armstrong](https://github.com/Alasdair) | [#467](https://github.com/riscv/sail-riscv/pull/467) |
+| Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zfbfmin | Not Started |  |  |
 | Zvfbfmin | Not Started |  |  |
 | Zvfbfwma | Not Started |  |  |
