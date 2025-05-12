@@ -8,7 +8,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Zawrs | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#777](https://github.com/riscv/sail-riscv/pull/777) |
 | Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zihintntl | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
