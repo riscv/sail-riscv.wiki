@@ -13,7 +13,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zihintntl | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
-| Zvfhmin | PR in Review | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
+| Zvfhmin | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
@@ -39,7 +39,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zfbfmin | Not Started |  |  |
 | Zvfbfmin | Not Started |  |  |
 | Zvfbfwma | Not Started |  |  |
-| Zvfh | PR in Review | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
+| Zvfh | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
 | Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 | Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
