@@ -21,7 +21,7 @@ Currently the code is not tested at all well. There's just a very old version of
 * ~~Add callbacks for state change events. [#494](../issues/494)~~
   * ~~Make RVFI a runtime option. [#932](../pull/932)~~
     * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
-      * Add Sail unit tests.
+      * Add Sail unit tests. [#710](../pull/710)
       * ~~Test against the ACTs. [#481](../issues/481)~~ (testing is being done in the riscv-arch-test repo; not duplicating here)
       * Test against a recent version of riscv-tests. See [#114](../issues/114)
 
