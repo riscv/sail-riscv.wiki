@@ -47,7 +47,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | :--------- | :--------: | :---------------------- | :------: |
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#454](https://github.com/riscv/sail-riscv/pull/454) |
-| Ssstrict |  |  |  |
+| Ssstrict | Always enabled in current implementation.<br> Add config option. |  |  |
 | Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 
 
@@ -69,7 +69,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ### Miscellaneous
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| E | Several PRs in Review | [Nathaniel Wesley Filardo](https://github.com/nwf) | [#646](https://github.com/riscv/sail-riscv/pull/646) |
+| E | Needs new Sail Release | [Nathaniel Wesley Filardo](https://github.com/nwf) | [#646](https://github.com/riscv/sail-riscv/pull/646) |
 | Zilsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
