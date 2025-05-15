@@ -107,7 +107,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Sdext | Developing | [Prashanth Mundkur](https://github.com/pmundkur) |  |
+| Sdext | Developing | [Prashanth Mundkur](https://github.com/pmundkur) |  [#954](https://github.com/riscv/sail-riscv/pull/954)|
 
 
 ## Other Features (Not Extension Specific)
