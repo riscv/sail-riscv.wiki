@@ -38,4 +38,5 @@ Currently the only programmatic verification interface is RVFI-DII, but it only 
 * ~~Add callbacks for state change events. [#494](../issues/494)~~
   * Add C++ library interface for instantiating the model, stepping it, and retreiving state change events.
   * Add support for logging state changes to a machine readable (e.g. Protobuf) file. [#545](../issues/545)
-  * Add RVVI API support.
+  * Add DPI compatible interface for RVVI Trace data.
+  * Add RVVI API support for lockstep execution.
