@@ -63,7 +63,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvks | Zvksed + Zvksh + Zvkb + Zvkt | x | x |
 | Zvksc | Zvks + Zvbc | x | x |
 | Zvksg | Zvks + Zvkg | x | x |
-| Zvkt | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#1028](https://github.com/riscv/sail-riscv/pull/1028) |
 
 ### Miscellaneous
 | Extension | Status | Developer | PR/Issue |
@@ -74,7 +73,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
 | Zcmt | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#757](https://github.com/riscv/sail-riscv/pull/757) |
-| Zkt | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#1028](https://github.com/riscv/sail-riscv/pull/1028) |
 
 
 ## Other Privileged Extensions
