@@ -17,7 +17,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| H/Sha | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur), [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
+| H/Sha | PR in Review | [Mingzhu Yan](https://github.com/trdthg), [Prashanth Mundkur](https://github.com/pmundkur), [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
 | Sm1p13 |  |  |  |
 | Ss1p13 |  |  |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
