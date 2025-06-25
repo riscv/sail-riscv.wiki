@@ -53,17 +53,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 
 ## Other Unprivileged Extensions
 
-### Vector Crypto Extensions
-| Extension | Status | Developer | PR/Issue |
-| ----------| ----- | -----| --- |
-| Zvksed | PR in Review | [Nadime Barhoumi](https://github.com/nadime15)  | [#848](https://github.com/riscv/sail-riscv/pull/848) |
-| Zvkn | Zvkned + Zvknhb + Zvkb + Zvkt | x | x |
-| Zvknc | Zvkn + Zvbc | x | x |
-| Zvkng | Zvkn + Zvkg | x | x |
-| Zvks | Zvksed + Zvksh + Zvkb + Zvkt | x | x |
-| Zvksc | Zvks + Zvbc | x | x |
-| Zvksg | Zvks + Zvkg | x | x |
-
 ### Miscellaneous
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
