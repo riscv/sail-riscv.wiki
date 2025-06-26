@@ -39,8 +39,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zvfbfmin | Not Started |  |  |
 | Zvfbfwma | Not Started |  |  |
 | Zvfh | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
-| Zvkng | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
-| Zvksg | See [Vector Crypto Extensions](Extension-Roadmap#vector-crypto-extensions) | X | X |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
