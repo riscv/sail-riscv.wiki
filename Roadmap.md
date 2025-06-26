@@ -27,7 +27,7 @@ Currently the code is not tested at all well. There's just a very old version of
 
 ## Extensions
 
-The two biggest missing pieces are Hypervisor and Vector Crypto. There are a number of smaller extensions that are missing too. Relevant PRs are tagged with the [`extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension)
+The biggest missing piece is Hypervisor. There are a number of smaller extensions that are missing too. Relevant PRs are tagged with the [`extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension)
 
 See [Extension Roadmap](Extension-Roadmap) for the full details.
 
