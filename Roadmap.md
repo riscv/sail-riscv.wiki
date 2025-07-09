@@ -22,7 +22,7 @@ Currently the code is not tested at all well. There's just a very old version of
   * ~~Make RVFI a runtime option. [#932](../pull/932)~~
     * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
       * Add Sail unit tests. [#710](../pull/710)
-      * Test against the ACTs. [#481](../issues/481)
+      * Test against the ACTs. [#1133](../issues/1133)
       * Test against a recent version of riscv-tests. See [#114](../issues/114)
 
 ## Extensions
