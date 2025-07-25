@@ -17,7 +17,7 @@ Alasdair Armstrong is working on adding a native configuration system to the Sai
 
 Currently the code is not tested at all well. There's just a very old version of the riscv-tests in the repo. Ideally we would have unit tests written in Sail, and a wide range of ELF tests. It would also be beneficial to avoid requiring users to set up a cross-compiler, RISCOF, etc. to run the tests since that is quite onerous. But we don't want to store ELF binaries in the repo like we currently do. See Jessica's comment in [#114](../issues/114).
 
-* Switch to native Sail project file. [#572](../issues/572)
+* ~~Switch to native Sail project file. [#572](../issues/572)~~
 * ~~Add callbacks for state change events. [#494](../issues/494)~~
   * ~~Make RVFI a runtime option. [#932](../pull/932)~~
     * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
