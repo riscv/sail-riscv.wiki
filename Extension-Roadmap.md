@@ -9,7 +9,7 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
-| Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
+| Zicbop | Just hints. Assembly will be added. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
 | Zihintntl | Just hints. Assembly will be added. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zihintpause | Just hints. Assembly will be added. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zvfhmin | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
