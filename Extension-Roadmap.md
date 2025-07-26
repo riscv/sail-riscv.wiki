@@ -10,8 +10,8 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | :--------- | :--------: | :---------------------- | :------: |
 | Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zicbop | Just hints. Assembly will be added with module system. | [MingZhu Yan](https://github.com/trdthg) | [#538](https://github.com/riscv/sail-riscv/pull/538) |
-| Zihintntl | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
-| Zihintpause | Just hints. Assembly will be added with module system. | [Jordan Carlin](https://github.com/jordancarlin) |  |
+| Zihintntl | Just hints. Assembly will be added. | [Jordan Carlin](https://github.com/jordancarlin) |  |
+| Zihintpause | Just hints. Assembly will be added. | [Jordan Carlin](https://github.com/jordancarlin) |  |
 | Zvfhmin | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#785](https://github.com/riscv/sail-riscv/pull/785) |
 
 ##### Privileged Extensions
@@ -31,8 +31,8 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Zicfilp | PR in Review, waiting on module system | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
-| Zicfiss | PR in Review, waiting on module system | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
+| Zicfilp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#361](https://github.com/riscv/sail-riscv/pull/361) |
+| Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
 | Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zfbfmin | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#1158](https://github.com/riscv/sail-riscv/pull/1158) |
 | Zvfbfmin | Not Started |  |  |
