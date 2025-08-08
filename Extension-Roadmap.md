@@ -53,7 +53,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 ### Miscellaneous
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| E | Needs new Sail Release | [Nathaniel Wesley Filardo](https://github.com/nwf) | [#646](https://github.com/riscv/sail-riscv/pull/646) |
 | Q | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#445](https://github.com/riscv/sail-riscv/pull/445) |
 | Zilsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
