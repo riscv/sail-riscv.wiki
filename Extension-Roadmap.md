@@ -9,7 +9,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
-| Zvfhmin | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#1163](https://github.com/riscv/sail-riscv/pull/1163) |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
@@ -32,7 +31,6 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
 | Zvfbfmin | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#1184](https://github.com/riscv/sail-riscv/pull/1184) |
 | Zvfbfwma | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#1185](https://github.com/riscv/sail-riscv/pull/1185) |
-| Zvfh | PR in Review. Just needs config flag. | [Wenyu Huang](https://github.com/wwwwwwOwO) | [#1163](https://github.com/riscv/sail-riscv/pull/1163) |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
