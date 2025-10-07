@@ -90,4 +90,3 @@ The following extensions are included in the RVA23 Profile but have not yet been
 | :--------- | :--------: | :---------------------- | :------: |
 | Big Endian | PR in Review | [Muhammad Hammad Bashir](https://github.com/MuhammadHammad001) | [#751](https://github.com/riscv/sail-riscv/pull/751) |
 | Mutable XLEN |  |  |  |
-| PMAs | PR in Review | [Tim Hutt](https://github.com/Timmmm) | [#866](https://github.com/riscv/sail-riscv/pull/866) |
