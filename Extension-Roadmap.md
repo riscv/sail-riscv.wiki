@@ -2,7 +2,7 @@ This page lists extensions and other features that are not yet supported. See [t
 
 ## RVA23 Profile Extensions
 
-The following extensions are included in the RVA23 Profile but have not yet been merged into the RISC-V Sail Model
+The following extensions are included in the [RVA23 Profile](https://github.com/riscv/riscv-profiles/blob/main/src/rva23-profile.adoc) but have not yet been merged into the RISC-V Sail Model
 
 ### Mandatory Extensions
 ##### Unprivileged Extensions
