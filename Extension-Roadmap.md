@@ -8,7 +8,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
+| Zic64b | Just an architectural option, not really an extension. <br>Support will be added with config system. | [Jordan Carlin](https://github.com/jordancarlin) | [#1351](https://github.com/riscv/sail-riscv/pull/1351) |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
