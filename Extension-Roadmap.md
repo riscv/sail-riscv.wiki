@@ -8,6 +8,10 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
+| Ziccif  |  |  |  |
+| Ziccrse |  |  |  | 
+| Ziccamoa |  |  |  |
+| Ziccism |  |  |  | 
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
