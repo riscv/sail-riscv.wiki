@@ -12,6 +12,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Ziccrse |  |  |  | 
 | Ziccamoa |  |  |  |
 | Ziccism |  |  |  | 
+| Za64rs |  |  |  |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
@@ -25,6 +26,12 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
+| Ssccptr | | | |
+| Sstvecd | | | |
+| Sstvala | | | |
+| Sscounterenw | | | |
+| Ssu64xl | | | |
+
 
 ### Optional Extensions
 ##### Unprivileged Extensions
@@ -32,6 +39,8 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | :--------- | :--------: | :---------------------- | :------: |
 | Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
 | Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. |  |  |
+| Ziccamoc | | | |
+
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
@@ -40,6 +49,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Ssstrict | Always enabled in current implementation.<br> Add config option. |  |  |
 | Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
+| Svvptc | | | |
 
 
 ## Other Unprivileged Extensions
