@@ -8,7 +8,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Ziccif  |  |  |  |
+| Ziccif  | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [1245](https://github.com/riscv/sail-riscv/pull/1245) |
 | Ziccrse |  |  |  | 
 | Ziccamoa |  |  |  |
 | Ziccism |  |  |  | 
