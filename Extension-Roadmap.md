@@ -27,7 +27,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Ssccptr | | | |
-| Sstvecd | | | |
+| Sstvecd | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur)| [#1377](https://github.com/riscv/sail-riscv/pull/1377) |
 | Sstvala | | | |
 | Sscounterenw | | | |
 | Ssu64xl | | | |
