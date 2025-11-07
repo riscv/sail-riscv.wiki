@@ -11,7 +11,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Ziccif  | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1245](https://github.com/riscv/sail-riscv/pull/1245) |
 | Ziccrse |  |  |  | 
 | Ziccamoa |  |  |  |
-| Ziccism |  |  |  | 
+| Zicclsm |  |  |  | 
 | Za64rs | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1386](https://github.com/riscv/sail-riscv/pull/1386) |
 
 ##### Privileged Extensions
@@ -57,6 +57,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Q | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#445](https://github.com/riscv/sail-riscv/pull/445) |
+| Za128rs | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1386](https://github.com/riscv/sail-riscv/pull/1386) |
 | Zilsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
