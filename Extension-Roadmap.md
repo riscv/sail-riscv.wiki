@@ -29,7 +29,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Ssccptr | | | |
 | Sstvala | | | |
 | Sscounterenw | | | |
-| Ssu64xl | | | |
+| Ssu64xl | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1387](https://github.com/riscv/sail-riscv/pull/1387) |
 
 
 ### Optional Extensions
