@@ -47,7 +47,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | :--------- | :--------: | :---------------------- | :------: |
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x) | [#573](https://github.com/riscv/sail-riscv/pull/573) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
-| Ssstrict | Always enabled in current implementation.<br> Add config option. |  |  |
+| Ssstrict | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1383](https://github.com/riscv/sail-riscv/pull/1383) |
 | Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Svvptc | | | |
 
