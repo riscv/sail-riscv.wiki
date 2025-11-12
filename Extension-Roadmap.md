@@ -12,7 +12,6 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Ziccrse |  |  |  | 
 | Ziccamoa |  |  |  |
 | Zicclsm |  |  |  | 
-| Za64rs | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1386](https://github.com/riscv/sail-riscv/pull/1386) |
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
@@ -29,7 +28,6 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Ssccptr | | | |
 | Sstvala | | | |
 | Sscounterenw | | | |
-| Ssu64xl | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1387](https://github.com/riscv/sail-riscv/pull/1387) |
 
 
 ### Optional Extensions
@@ -57,7 +55,6 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Q | PR in Review | [Jordan Carlin](https://github.com/jordancarlin) | [#445](https://github.com/riscv/sail-riscv/pull/445) |
-| Za128rs | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1386](https://github.com/riscv/sail-riscv/pull/1386) |
 | Zilsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
