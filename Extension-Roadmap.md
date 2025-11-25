@@ -34,7 +34,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Zicfiss | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#377](https://github.com/riscv/sail-riscv/pull/377) |
+| Zicfiss | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1408](https://github.com/riscv/sail-riscv/pull/1408) |
 | Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ziccamoc | | [Prashanth Mundkur](https://github.com/pmundkur) | |
 
