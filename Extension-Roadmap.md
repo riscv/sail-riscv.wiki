@@ -102,4 +102,5 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 ## Unratified Extensions
 | Feature| Extension Development Stage | Status | Developer | PR/Issue |
 | :--------- | :--------- | :--------: | :---------------------- | :------: |
-| Sspmp & related extensions | Under ARC Review | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457)
+| Sspmp & related extensions | Under ARC Review | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457) |
+| Zvzip  | Under Development | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1449](https://github.com/riscv/sail-riscv/pull/1449) |
