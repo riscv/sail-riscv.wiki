@@ -11,7 +11,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Ziccif  | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1245](https://github.com/riscv/sail-riscv/pull/1245) |
 | Ziccrse |  | [Prashanth Mundkur](https://github.com/pmundkur) |  | 
 | Ziccamoa |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
-| Zicclsm |  | [Prashanth Mundkur](https://github.com/pmundkur) |  | 
+| Zicclsm | PR in review | [tongjiacheng](https://github.com/challenger1024) | [#1468](https://github.com/riscv/sail-riscv/pull/1468) | 
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
