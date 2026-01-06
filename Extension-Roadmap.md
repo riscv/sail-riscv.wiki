@@ -58,6 +58,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Zclsd | PR in Review | [Mingzhu Yan](https://github.com/trdthg) | [#765](https://github.com/riscv/sail-riscv/pull/765) |
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
 | Zcmt | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#757](https://github.com/riscv/sail-riscv/pull/757) |
+| Zalasr | PR in Review | [Brendan Sweeney](https://github.com/mehnadnerd) | [#328](https://github.com/riscv/sail-riscv/pull/328) |
 
 
 ## Other Privileged Extensions
