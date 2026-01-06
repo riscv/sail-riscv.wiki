@@ -75,6 +75,7 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 | Smnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Smrnmi | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
 | Smstateen | PR in Review | [Nadime Barhoumi](https://github.com/nadime15), [MingZhu Yan](https://github.com/trdthg) | [#910](https://github.com/riscv/sail-riscv/pull/910) |
+| Spmp | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457)
 
 ### Supervisor Mode
 | Extension | Status | Developer | PR/Issue |
