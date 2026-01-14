@@ -23,7 +23,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ss1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
-| Ssstateen | PR in Review | [Nadime Barhoumi](https://github.com/nadime15), [MingZhu Yan](https://github.com/trdthg) | [#910](https://github.com/riscv/sail-riscv/pull/910) |
 | Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
 | Svnapot | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
@@ -77,7 +76,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Smmpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Smnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Smrnmi | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
-| Smstateen | PR in Review | [Nadime Barhoumi](https://github.com/nadime15), [MingZhu Yan](https://github.com/trdthg) | [#910](https://github.com/riscv/sail-riscv/pull/910) |
 
 ### Supervisor Mode
 | Extension | Status | Developer | PR/Issue |
