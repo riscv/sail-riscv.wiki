@@ -18,7 +18,7 @@ The table shows the PRs for each extension where available.  If a developer has 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| H/Sha | [More detailed status](https://github.com/riscv/sail-riscv/wiki/Hypervisor-Implementation-Status) | [Mingzhu Yan](https://github.com/trdthg), [Prashanth Mundkur](https://github.com/pmundkur), [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
+| H/Sha | [More detailed status](https://github.com/riscv/sail-riscv/wiki/Hypervisor-Implementation-Status) | [Mingzhu Yan](https://github.com/trdthg), [Nadime Barhoumi](https://github.com/nadime15), [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
 | Sm1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ss1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
