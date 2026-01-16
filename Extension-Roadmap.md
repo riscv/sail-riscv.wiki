@@ -85,7 +85,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ssccfg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
 | Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [@KotorinMinami](https://github.com/KotorinMinami) | [#956](https://github.com/riscv/sail-riscv/pull/956) |
 | Ssdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
-| Ssqosid | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#379](https://github.com/riscv/sail-riscv/pull/379) |
 
 ### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
