@@ -72,7 +72,7 @@ The tables below list tasks with their current status, TODOs, and known issues f
 | add except context for H extension | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1451](https://github.com/riscv/sail-riscv/pull/1451)
 | Add Hypervisor exception causes | Merged | [nadime15](https://github.com/nadime15) | [1480](https://github.com/riscv/sail-riscv/pull/1480)
 | Add Hypervisor interrupt causes | Merged | [nadime15](https://github.com/nadime15) | [1481](https://github.com/riscv/sail-riscv/pull/1481)
-| Add hypervisor helper to check if privilege level is virtual moden | Merged | [nadime15](https://github.com/nadime15) | [1482](https://github.com/riscv/sail-riscv/pull/1482)
+| Add hypervisor helper to check if privilege level is virtual mode | Merged | [nadime15](https://github.com/nadime15) | [1482](https://github.com/riscv/sail-riscv/pull/1482)
 ### TODOs
 
 | Title | Note |
