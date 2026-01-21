@@ -67,12 +67,12 @@ The tables below list tasks with their current status, TODOs, and known issues f
 | Title | Status |  Developer | PR |
 | :--------- | :--------: | :---------------------- | :------: |
 | Add Hypervisor Extension | Draft PR | [trdthg](https://github.com/trdthg) | [1419](https://github.com/riscv/sail-riscv/pull/1419) |
-| Add csr_name_map and is_CSR_defined for H_ext registers | PR in Review | [trdthg](https://github.com/trdthg) | [1110](https://github.com/riscv/sail-riscv/pull/1110) | 
+| Add Hypervisor CSR and virtual Supervisor CSR handling | PR in Review | [trdthg](https://github.com/trdthg) | [1110](https://github.com/riscv/sail-riscv/pull/1110) | 
 | Add H_ext trap_handler support | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1290](https://github.com/riscv/sail-riscv/pull/1290)  |
 | add except context for H extension | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1451](https://github.com/riscv/sail-riscv/pull/1451)
-| Add Hypervisor exception causes | PR in Review | [nadime15](https://github.com/nadime15) | [1480](https://github.com/riscv/sail-riscv/pull/1480)
-| Add Hypervisor interrupt causes | PR in Review | [nadime15](https://github.com/nadime15) | [1481](https://github.com/riscv/sail-riscv/pull/1481)
-| Add hypervisor helper to check if privilege level is virtual moden | PR in Review | [nadime15](https://github.com/nadime15) | [1482](https://github.com/riscv/sail-riscv/pull/1482)
+| Add Hypervisor exception causes | Merged | [nadime15](https://github.com/nadime15) | [1480](https://github.com/riscv/sail-riscv/pull/1480)
+| Add Hypervisor interrupt causes | Merged | [nadime15](https://github.com/nadime15) | [1481](https://github.com/riscv/sail-riscv/pull/1481)
+| Add hypervisor helper to check if privilege level is virtual moden | Merged | [nadime15](https://github.com/nadime15) | [1482](https://github.com/riscv/sail-riscv/pull/1482)
 ### TODOs
 
 | Title | Note |
