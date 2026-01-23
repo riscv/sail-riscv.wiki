@@ -77,7 +77,7 @@ The tables below list tasks with their current status, TODOs, and known issues f
 
 | Title | Note |
 | :--------- | :-----------: |
-| Add two-stage address translation | |
+| Add two-stage address translation | Work in progress by [nadime15](https://github.com/nadime15) |
 | Add Hypervisor Instructions | | 
 | Adapt system instructions (ECALL, SRET, WFI, SFENCE_VMA) | See base_insts.sail |
 | Augment and modify machine CSRs (mstatus, mstatush, mideleg, mip, and mie, and add CSRs mtval2 and mtinst) | |
