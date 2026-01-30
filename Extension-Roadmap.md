@@ -103,6 +103,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | :--------- | :--------- | :--------: | :---------------------- | :------: |
 | Sspmp & related extensions | Under ARC Review | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457) |
 | Zvzip | Under Development | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1449](https://github.com/riscv/sail-riscv/pull/1449) |
-| Zvabd | Under Development | PR in review | [TinyuengKwan](https://github.com/TinyuengKwan) | [#1478](https://github.com/riscv/sail-riscv/pull/1478) |
+| Zvabd | Internal Review | PR in review | [TinyuengKwan](https://github.com/TinyuengKwan) | [#1478](https://github.com/riscv/sail-riscv/pull/1478) |
 | Zvdot4a8i | Under Development | PR in review | [Nicolas Brunie](https://github.com/nibrunieAtSi5) | [#1495](https://github.com/riscv/sail-riscv/pull/1495) |
 | Zibi | Internal Review | PR in review | [tongjiacheng](https://github.com/challenger1024) | [#1507](https://github.com/riscv/sail-riscv/pull/1507) |
