@@ -66,15 +66,16 @@ The tables below list tasks with their current status, TODOs, and known issues f
 
 | Title | Status |  Developer | PR | Begin | End |
 | :--------- | :--------: | :---------------------- | :------: | :-------: | :-------: | 
-| Add Hypervisor Extension | Draft PR | [trdthg](https://github.com/trdthg) | [1419](https://github.com/riscv/sail-riscv/pull/1419) | Dec 2025 | |
-| Add Hypervisor CSR and virtual Supervisor CSR handling | PR in Review | [trdthg](https://github.com/trdthg) | [1110](https://github.com/riscv/sail-riscv/pull/1110) | June 2025 | |
-| Add H_ext trap_handler support | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1290](https://github.com/riscv/sail-riscv/pull/1290) | Sept 2025 | | 
-| add except context for H extension | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1451](https://github.com/riscv/sail-riscv/pull/1451) | Dec 2025 | | 
+| Add Hypervisor Extension | Draft PR | [trdthg](https://github.com/trdthg) | [1419](https://github.com/riscv/sail-riscv/pull/1419) | Dec 2025 | - |
+| Add Hypervisor CSR and virtual Supervisor CSR handling | PR in Review | [trdthg](https://github.com/trdthg) | [1110](https://github.com/riscv/sail-riscv/pull/1110) | June 2025 | - |
+| Add H_ext trap_handler support | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1290](https://github.com/riscv/sail-riscv/pull/1290) | Sept 2025 | - | 
+| add except context for H extension | PR in Review | [KotorinMinami](https://github.com/KotorinMinami) | [1451](https://github.com/riscv/sail-riscv/pull/1451) | Dec 2025 | - | 
 | Add Hypervisor exception causes | Merged | [nadime15](https://github.com/nadime15) | [1480](https://github.com/riscv/sail-riscv/pull/1480) | Jan 2026 | Jan 2026 | 
 | Add Hypervisor interrupt causes | Merged | [nadime15](https://github.com/nadime15) | [1481](https://github.com/riscv/sail-riscv/pull/1481) | Jan 2026 | Jan 2026 |
 | Add hypervisor helper to check if privilege level is virtual mode | Merged | [nadime15](https://github.com/nadime15) | [1482](https://github.com/riscv/sail-riscv/pull/1482) | Jan 2026 | Jan 2026 |
 | Fix CSR privilege check for hypervisor mode | Merged | [pmundkur](https://github.com/pmundkur) | [1504](https://github.com/riscv/sail-riscv/pull/1504) | Jan 2026 | Jan 2026 |
-| Add Hypervisor 2-Stage Address Translation | Draft PR | [nadime15](https://github.com/nadime15) | [1513](https://github.com/riscv/sail-riscv/pull/1513) | Jan 2026 |  |
+| Add Hypervisor 2-Stage Address Translation | Draft PR | [nadime15](https://github.com/nadime15) | [1513](https://github.com/riscv/sail-riscv/pull/1513) | Jan 2026 | - |
+
 ### TODOs
 
 | Title | Note |
