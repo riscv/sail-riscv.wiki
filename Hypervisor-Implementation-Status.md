@@ -73,11 +73,12 @@ The tables below list tasks with their current status, TODOs, and known issues f
 | Add Hypervisor exception causes | Merged | [nadime15](https://github.com/nadime15) | [1480](https://github.com/riscv/sail-riscv/pull/1480)
 | Add Hypervisor interrupt causes | Merged | [nadime15](https://github.com/nadime15) | [1481](https://github.com/riscv/sail-riscv/pull/1481)
 | Add hypervisor helper to check if privilege level is virtual mode | Merged | [nadime15](https://github.com/nadime15) | [1482](https://github.com/riscv/sail-riscv/pull/1482)
+| Fix CSR privilege check for hypervisor mode | Merged | [pmundkur](https://github.com/pmundkur) | [1504](https://github.com/riscv/sail-riscv/pull/1504) |
+| Add Hypervisor 2-Stage Address Translation | Draft PR | [nadime15](https://github.com/nadime15) | [1513](https://github.com/riscv/sail-riscv/pull/1513) 
 ### TODOs
 
 | Title | Note |
 | :--------- | :-----------: |
-| Add two-stage address translation | Work in progress by [nadime15](https://github.com/nadime15) |
 | Add Hypervisor Instructions | | 
 | Adapt system instructions (ECALL, SRET, WFI, SFENCE_VMA) | See base_insts.sail |
 | Augment and modify machine CSRs (mstatus, mstatush, mideleg, mip, and mie, and add CSRs mtval2 and mtinst) | |
