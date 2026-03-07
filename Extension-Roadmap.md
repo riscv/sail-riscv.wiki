@@ -23,7 +23,7 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ss1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
-| Svade | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
+| Svade | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1599](https://github.com/riscv/sail-riscv/pull/1599) |
 | Svnapot | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1596](https://github.com/riscv/sail-riscv/pull/1596) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
 | Ssccptr | | [Prashanth Mundkur](https://github.com/pmundkur) | |
@@ -44,7 +44,7 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x), [Prashanth Mundkur](https://github.com/pmundkur) | [#573](https://github.com/riscv/sail-riscv/pull/573), [#1588](https://github.com/riscv/sail-riscv/pull/1588)(partial) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Ssstrict | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1383](https://github.com/riscv/sail-riscv/pull/1383) |
-| Svadu | PR in Review | [MingZhu Yan](https://github.com/trdthg) | [#725](https://github.com/riscv/sail-riscv/pull/725) |
+| Svadu | PR in Review | [Pashanth Mundkur](https://github.com/pmundkur) | [#1599](https://github.com/riscv/sail-riscv/pull/1599) |
 | Svvptc | | [Prashanth Mundkur](https://github.com/pmundkur) | |
 
 
