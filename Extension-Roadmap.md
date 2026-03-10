@@ -96,6 +96,8 @@ The table shows the PRs for each extension where available.  If a developer has 
 | :--------- | :--------: | :---------------------- | :------: |
 | Big Endian | PR in Review | [Muhammad Hammad Bashir](https://github.com/MuhammadHammad001) | [#751](https://github.com/riscv/sail-riscv/pull/751) |
 | Mutable XLEN |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
+| External Interrupts (e.g. via PLIC) | | | |
+
 
 ## Unratified Extensions
 | Feature| Extension Development Stage | Status | Developer | PR/Issue |
