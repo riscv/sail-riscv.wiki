@@ -11,7 +11,7 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Ziccif  | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1245](https://github.com/riscv/sail-riscv/pull/1245) |
-| Ziccrse |  | [Prashanth Mundkur](https://github.com/pmundkur) |  | 
+| Ziccrse |  PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1605](https://github.com/riscv/sail-riscv/pull/1605) | 
 | Ziccamoa | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1605](https://github.com/riscv/sail-riscv/pull/1605) |
 | Zicclsm | PR in review | [tongjiacheng](https://github.com/challenger1024) | [#1468](https://github.com/riscv/sail-riscv/pull/1468) | 
 
