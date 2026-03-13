@@ -11,8 +11,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Ziccif  | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1245](https://github.com/riscv/sail-riscv/pull/1245) |
-| Ziccrse |  PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1605](https://github.com/riscv/sail-riscv/pull/1605) | 
-| Ziccamoa | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1605](https://github.com/riscv/sail-riscv/pull/1605) |
 | Zicclsm | PR in review | [tongjiacheng](https://github.com/challenger1024) | [#1468](https://github.com/riscv/sail-riscv/pull/1468) | 
 
 ##### Privileged Extensions
@@ -33,7 +31,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. | [Prashanth Mundkur](https://github.com/pmundkur) |  |
-| Ziccamoc | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1605](https://github.com/riscv/sail-riscv/pull/1605) |
 
 
 ##### Privileged Extensions
