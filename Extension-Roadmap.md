@@ -23,7 +23,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Svade | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1599](https://github.com/riscv/sail-riscv/pull/1599) |
 | Svpbmt | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#393](https://github.com/riscv/sail-riscv/pull/393) |
-| Ssccptr | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1611](https://github.com/riscv/sail-riscv/pull/1611) |
 
 
 ### Optional Extensions
