@@ -10,7 +10,7 @@ The table shows the PRs for each extension where available.  If a developer has 
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Ziccif  | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1245](https://github.com/riscv/sail-riscv/pull/1245) |
+| Ziccif  | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1630](https://github.com/riscv/sail-riscv/pull/1630) |
 | Zicclsm | PR in review | [tongjiacheng](https://github.com/challenger1024) | [#1468](https://github.com/riscv/sail-riscv/pull/1468) | 
 
 ##### Privileged Extensions
