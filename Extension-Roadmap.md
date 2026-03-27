@@ -21,7 +21,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ss1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
-| Svade | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1599](https://github.com/riscv/sail-riscv/pull/1599) |
 | Svpbmt | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1626](https://github.com/riscv/sail-riscv/pull/1626) |
 
 
@@ -38,7 +37,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x), [Prashanth Mundkur](https://github.com/pmundkur) | [#573](https://github.com/riscv/sail-riscv/pull/573), [#1588](https://github.com/riscv/sail-riscv/pull/1588)(partial) |
 | Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Ssstrict | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1383](https://github.com/riscv/sail-riscv/pull/1383) |
-| Svadu | PR in Review | [Pashanth Mundkur](https://github.com/pmundkur) | [#1599](https://github.com/riscv/sail-riscv/pull/1599) |
 
 ## Other Unprivileged Extensions
 
