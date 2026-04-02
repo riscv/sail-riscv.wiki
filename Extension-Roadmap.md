@@ -28,7 +28,7 @@ The table shows the PRs for each extension where available.  If a developer has 
 ##### Unprivileged Extensions
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
-| Zama16b | Just an architectural option, not really an extension. <br>Support will be added with config system. | [Prashanth Mundkur](https://github.com/pmundkur) |  |
+| Zama16b | This requires the support for the Misaligned Atomicity Granule PMA [#1644](https://github.com/riscv/sail-riscv/pull/1644) | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 
 
 ##### Privileged Extensions
