@@ -7,10 +7,6 @@ The following extensions are included in the [RVA23 Profile](https://github.com/
 The table shows the PRs for each extension where available.  If a developer has been assigned an extension, but no PR is noted, it is likely that work hasn't yet started on that extension.
 
 ### Mandatory Extensions
-##### Unprivileged Extensions
-| Extension | Status | Developer | PR/Issue |
-| :--------- | :--------: | :---------------------- | :------: |
-| Zicclsm | PR in review | [tongjiacheng](https://github.com/challenger1024) | [#1468](https://github.com/riscv/sail-riscv/pull/1468) | 
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
