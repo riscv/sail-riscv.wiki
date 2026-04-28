@@ -2,6 +2,10 @@
 
 This page is meant to track progress, TODOs, and issues for the Hypervisor extensions implementation. The goal is to coordinate the work for adding Hypervisor support to the Sail RISC-V Model and to provide contributors a clear overview of ongoing progress, open tasks, and known issues.
 
+## Reference Implementation 
+
+A full implementation and continuously updated, (though not yet officially merged) implementation of the Hypervisor specification is available at https://github.com/nadime15/sail-riscv/tree/hypervisor. This version is open for reviewing and testing, with the goal of gradually merging it piecewise into the master branch.
+
 ## Extensions that interact with the Hypervisor extension
 
 Due to the complexity and intrusive nature of the hypervisor extension, many extensions interact with the hypervisor extension in one way or another and need to be reviewed. In particular, beyond adding the hypervisor-only components, extensions may need to:
@@ -57,8 +61,6 @@ The following tables list the extensions that need to be reviewed.
 Besides revising existing extensions, the Hypervisor extension introduces a significant amount of new code that needs to be implemented. This includes granular CSR access handling, two-stage address translation, virtualization of exceptions and timers, support for new instructions, and more.
 
 A draft PR for the Hypervisor extension has already been opened by [defermelowie](https://github.com/defermelowie). It can serve as a starting point for follow-up PRs, whether contributors want to extract smaller pieces or build on top of the existing work: https://github.com/riscv/sail-riscv/pull/612. 
-
-A full implementation and continuously updated, (though not yet officially merged) implementation of the Hypervisor specification is available at https://github.com/nadime15/sail-riscv/tree/hypervisor. This version is open for reviewing and testing, with the goal of gradually merging it piecewise into the master branch.
 
 The tables below list tasks with their current status, TODOs, and known issues for contributors to reference. 
 
