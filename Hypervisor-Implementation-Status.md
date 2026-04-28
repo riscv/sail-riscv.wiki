@@ -76,7 +76,7 @@ The tables below list tasks with their current status, TODOs, and known issues f
 | Fix CSR privilege check for hypervisor mode | Merged | [pmundkur](https://github.com/pmundkur) | [1504](https://github.com/riscv/sail-riscv/pull/1504) | 2026-01 | 2026-01 |
 | Add Hypervisor 2-Stage Address Translation | Draft PR | [nadime15](https://github.com/nadime15) | [1513](https://github.com/riscv/sail-riscv/pull/1513) | 2026-01 | - |
 | Add Hypervisor Instructions | Draft PR | [nadime15](https://github.com/nadime15) | [1545](https://github.com/riscv/sail-riscv/pull/1545) | 2026-02 | - |
-| Add Hypervisor Virtual Instruction Exception Handling for CSR Accesses | PR | [nadime15](https://github.com/nadime15) | [1624](https://github.com/riscv/sail-riscv/pull/1624) | 2026-03 | - |
+| Add Hypervisor Virtual Instruction Exception Handling for CSR Accesses | Merged | [nadime15](https://github.com/nadime15) | [1624](https://github.com/riscv/sail-riscv/pull/1624) | 2026-03 | 2026-04 |
 
 ### TODOs
 
