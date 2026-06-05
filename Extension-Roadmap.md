@@ -14,8 +14,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | H/Sha | [More detailed status](https://github.com/riscv/sail-riscv/wiki/Hypervisor-Implementation-Status) | [Mingzhu Yan](https://github.com/trdthg), [Nadime Barhoumi](https://github.com/nadime15), [Lowie Deferme](https://github.com/defermelowie) | [#612](https://github.com/riscv/sail-riscv/pull/612) |
 | Sm1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ss1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
-| Ssnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
-| Supm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 
 
 ### Optional Extensions
@@ -29,7 +27,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x), [Prashanth Mundkur](https://github.com/pmundkur) | [#573](https://github.com/riscv/sail-riscv/pull/573), [#1588](https://github.com/riscv/sail-riscv/pull/1588)(partial) |
-| Sspm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404), [Nadime Barhoumi](https://github.com/nadime15) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Ssstrict | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1383](https://github.com/riscv/sail-riscv/pull/1383) |
 
 ## Other Unprivileged Extensions
@@ -56,8 +53,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
 | Smdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
 | Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
-| Smmpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
-| Smnpm | PR in Review | [HAMZA-AFZAL404](https://github.com/HAMZA-AFZAL404) | [#969](https://github.com/riscv/sail-riscv/pull/969) |
 | Smrnmi | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
 
 ### Supervisor Mode
