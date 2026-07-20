@@ -17,11 +17,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 
 
 ### Optional Extensions
-##### Unprivileged Extensions
-| Extension | Status | Developer | PR/Issue |
-| :--------- | :--------: | :---------------------- | :------: |
-| Zama16b | PR in review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1817](https://github.com/riscv/sail-riscv/pull/1817) |
-
 
 ##### Privileged Extensions
 | Extension | Status | Developer | PR/Issue |
