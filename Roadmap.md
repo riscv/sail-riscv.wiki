@@ -27,9 +27,7 @@ Currently the code is not tested at all well. There's just a very old version of
 
 ## Extensions
 
-The biggest missing piece is Hypervisor. There are a number of smaller extensions that are missing too. Relevant PRs are tagged with the [`extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension)
-
-See [Extension Roadmap](Extension-Roadmap) for the full details.
+Relevant PRs are tagged with the [`extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension). See [Extension Roadmap](Extension-Roadmap) for the full details.
 
 ## Verification Interface
 
