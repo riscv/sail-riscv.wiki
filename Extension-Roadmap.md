@@ -45,7 +45,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Smcdeleg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
 | Smcsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [@KotorinMinami](https://github.com/KotorinMinami) | [#956](https://github.com/riscv/sail-riscv/pull/956) |
 | Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
-| Smdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
 | Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
 | Smrnmi | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
 
@@ -56,7 +55,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ssaia |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ssccfg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
 | Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [@KotorinMinami](https://github.com/KotorinMinami) | [#956](https://github.com/riscv/sail-riscv/pull/956) |
-| Ssdbltrp | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#416](https://github.com/riscv/sail-riscv/pull/416) |
 
 ### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
