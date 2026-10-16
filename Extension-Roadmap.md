@@ -47,6 +47,8 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ssaia |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Ssccfg | PR in Review | [Andrew de los Reyes](https://github.com/adlr) | [#396](https://github.com/riscv/sail-riscv/pull/369) |
 | Sscsrind | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos), [@KotorinMinami](https://github.com/KotorinMinami) | [#956](https://github.com/riscv/sail-riscv/pull/956) |
+| Sspmp & related extensions | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457) |
+
 
 ### Debug Mode/Other
 | Extension | Status | Developer | PR/Issue |
@@ -63,7 +65,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 ## Unratified Extensions
 | Feature| Extension Development Stage | Status | Developer | PR/Issue |
 | :--------- | :--------- | :--------: | :---------------------- | :------: |
-| Sspmp & related extensions | Under ARC Review | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457) |
 | Zvzip | Under Development | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1449](https://github.com/riscv/sail-riscv/pull/1449) |
 | Zvdot4a8i | Under Development | PR in review | [Nicolas Brunie](https://github.com/nibrunieAtSi5) | [#1495](https://github.com/riscv/sail-riscv/pull/1495) |
 | Smsdid | Under Development | PR in review | [@KotorinMinami](https://github.com/KotorinMinami) | [#1727](https://github.com/riscv/sail-riscv/pull/1727)
