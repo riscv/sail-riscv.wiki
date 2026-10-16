@@ -10,7 +10,7 @@ Alasdair Armstrong is working on adding a native configuration system to the Sai
   * ~~Add flags for all the options that are currently hard-coded.~~
     * Clean up the organisation of the code & files so it makes sense. It's a bit of a tangled web at the moment.
 * ~~Fix misaligned accesses and add options for common behaviours. [#49](../issues/49)~~
-* Add extensions for the (un)privileged spec versions. [#319](../issues/319)
+* ~~Add extensions for the privileged spec versions. [#319](../issues/319)~~
 * ~~Make XLEN and FLEN runtime options. [#870](../issues/870)~~
 
 ## Testing & Infrastructure
@@ -23,7 +23,7 @@ Currently the code is not tested at all well. There's just a very old version of
     * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
       * ~~Add Sail unit tests. [#710](../pull/710)~~
       * ~~Test against a recent version of riscv-tests. See [#114](../issues/114)~~
-      * Test against the ACTs. [#1133](../issues/1133)
+      * ~~Test against the ACTs. [#1133](../issues/1133)~~
 
 ## Extensions
 
