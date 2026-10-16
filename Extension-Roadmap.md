@@ -15,14 +15,6 @@ The table shows the PRs for each extension where available.  If a developer has 
 | Ss1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 
 
-### Optional Extensions
-
-##### Privileged Extensions
-| Extension | Status | Developer | PR/Issue |
-| :--------- | :--------: | :---------------------- | :------: |
-| Sdtrig | PR in Review | [Yazan Hussnain](https://github.com/YazanHussnain-10x), [Prashanth Mundkur](https://github.com/pmundkur) | [#573](https://github.com/riscv/sail-riscv/pull/573), [#1588](https://github.com/riscv/sail-riscv/pull/1588)(partial) |
-| Ssstrict | PR in Review | [Prashanth Mundkur](https://github.com/pmundkur) | [#1383](https://github.com/riscv/sail-riscv/pull/1383) |
-
 ## Other Unprivileged Extensions
 
 ### Miscellaneous
