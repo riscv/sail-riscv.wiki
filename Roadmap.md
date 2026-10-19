@@ -1,33 +1,36 @@
-These are the main areas where work is happening. Indentation indicates dependencies.
-
-## Configuration
-
-The implementation defined behaviour in RISC-V is near limitless, but only a small number of configuration flags are exposed by the emulator currently because they are very tedious to wire in.
-
-Alasdair Armstrong is working on adding a native configuration system to the Sail language which will be a lot easier to use.
-
-* ~~Move from using `sys_foo_enable()` style callbacks to Alasdair's new native config system, once implemented. [#495](../issues/495)~~
-  * ~~Add flags for all the options that are currently hard-coded.~~
-    * Clean up the organisation of the code & files so it makes sense. It's a bit of a tangled web at the moment.
-* ~~Fix misaligned accesses and add options for common behaviours. [#49](../issues/49)~~
-* ~~Add extensions for the privileged spec versions. [#319](../issues/319)~~
-* ~~Make XLEN and FLEN runtime options. [#870](../issues/870)~~
-
-## Testing & Infrastructure
-
-Currently the code is not tested at all well. There's just a very old version of the riscv-tests in the repo. Ideally we would have unit tests written in Sail, and a wide range of ELF tests. It would also be beneficial to avoid requiring users to set up a cross-compiler, RISCOF, etc. to run the tests since that is quite onerous. But we don't want to store ELF binaries in the repo like we currently do. See Jessica's comment in [#114](../issues/114).
-
-* ~~Switch to native Sail project file. [#572](../issues/572)~~
-* ~~Add callbacks for state change events. [#494](../issues/494)~~
-  * ~~Make RVFI a runtime option. [#932](../pull/932)~~
-    * ~~Switch to CMake. [#551](../issues/551), [#647](../issues/647)~~
-      * ~~Add Sail unit tests. [#710](../pull/710)~~
-      * ~~Test against a recent version of riscv-tests. See [#114](../issues/114)~~
-      * ~~Test against the ACTs. [#1133](../issues/1133)~~
+These are some areas that need some attention and improvement.
 
 ## Extensions
 
-Relevant PRs are tagged with the [`extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension). See [Extension Roadmap](Extension-Roadmap) for the full details.
+There is a backlog of extensions that need to be merged.  Relevant PRs are tagged with the [`extension` label](../pulls?q=is%3Apr+is%3Aopen+label%3Aextension). See [Extension Roadmap](Extension-Roadmap) for the full details.
+
+## Testing & Infrastructure
+
+The tests that are run in CI take up significant time, and are quite inefficient: tests are run for multiple versions of CMake, with little benefit. This should transition to a test CI workflow that is quicker and ideally does not depend on `ctest` from CMake.  Updating `riscv-arch-tests` will bring in a much larger number of tests, which makes addressing this a priority.
+
+## Benchmarking workflow
+
+It would be good to add a benchmarking workflow that runs either per-commit, or weekly, to track performance regressions.  This could build on https://github.com/riscv/sail-riscv/pull/1674 or start afresh.
+
+## Documentation 
+
+There needs to be some discussion around how the Sail model is integrated into the specification.  The upstream specification is considering the use of UDB to generate a page per-instruction section, where the Sail instruction semantics could be integrated.  Could the Sail instruction encoding diagrams also be integrated that way?  What about CSR encodings?  Addressing this would involve strategizing with UDB to figure out the best way and avoid duplicated effort.
+
+## Improving GDB support
+
+The GDB interface does not currently support vector registers and CSRs.   When the Sdext extension is integrated, how would it integrate with the GDB interface?
+
+## Integrating the RVVTS vector test suite
+
+The RVVTS test suite seems quite valuable but has not been integrated.  See https://github.com/riscv/sail-riscv/issues/1800
+
+## Factoring out non-hart components into separate Sail projects
+
+The CLINT interrupt controller and HTIF device are currently part of the hart in the generated model.  They need to be factored out in a way that makes it easier to integrate other controllers such as the IMSIC and APLIC from the AIA specification, and interact well with components such as the IOMMU and custom devices such as a UART.
+
+## Integrating the RISC-V litmus tests
+
+The litmus tests are not being run against the model, which has resulted in some things breaking (e.g. https://github.com/riscv/sail-riscv/issues/1761).  These tests should be run in CI.
 
 ## Verification Interface
 
