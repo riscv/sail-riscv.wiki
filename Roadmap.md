@@ -18,7 +18,7 @@ There needs to be some discussion around how the Sail model is integrated into t
 
 ## Improving GDB support
 
-The GDB interface does not currently support vector registers and CSRs.   When the Sdext extension is integrated, how would it integrate with the GDB interface?
+The GDB interface does not currently support vector registers and CSRs.   When the Sdext extension is integrated, how would it integrate with the GDB interface? The GDB support also does not have any unit tests; it would be good to fix this.
 
 ## Integrating the RVVTS vector test suite
 
