@@ -15,7 +15,8 @@ All RVA23 mandatory and optional extensions are supported.
 | Zcmp | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#730](https://github.com/riscv/sail-riscv/pull/730) |
 | Zcmt | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#757](https://github.com/riscv/sail-riscv/pull/757) |
 | Zalasr | PR in Review | [Brendan Sweeney](https://github.com/mehnadnerd) | [#328](https://github.com/riscv/sail-riscv/pull/328) |
-
+| Ztso | | | |
+| Ziccid | | | |
 
 ## Other Privileged Extensions
 ### Machine Mode
@@ -32,6 +33,7 @@ All RVA23 mandatory and optional extensions are supported.
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Ssaia |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
+| Ssctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
 | Sspmp & related extensions | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457) |
 
 
