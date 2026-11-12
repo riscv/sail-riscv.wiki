@@ -24,7 +24,6 @@ All RVA23 mandatory and optional extensions are supported.
 | Sm1p12 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Sm1p13 |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
 | Smaia |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
-| Smcdeleg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#2079](https://github.com/riscv/sail-riscv/pull/2079) |
 | Smctr | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#491](https://github.com/riscv/sail-riscv/pull/491) |
 | Smepmp | PR in Review | [@KotorinMinami](https://github.com/KotorinMinami) | [#601](https://github.com/riscv/sail-riscv/pull/601) |
 | Smrnmi | PR in Review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#396](https://github.com/riscv/sail-riscv/pull/396) |
@@ -33,7 +32,6 @@ All RVA23 mandatory and optional extensions are supported.
 | Extension | Status | Developer | PR/Issue |
 | :--------- | :--------: | :---------------------- | :------: |
 | Ssaia |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
-| Ssccfg | PR in Review | [Nadime Barhoumi](https://github.com/nadime15) | [#2079](https://github.com/riscv/sail-riscv/pull/2079) |
 | Sspmp & related extensions | PR in Review | [@Fly0307](https://github.com/Fly0307) | [#1457](https://github.com/riscv/sail-riscv/pull/1457) |
 
 
