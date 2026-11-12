@@ -46,10 +46,3 @@ All RVA23 mandatory and optional extensions are supported.
 | :--------- | :--------: | :---------------------- | :------: |
 | Big Endian | PR in Review | [Muhammad Hammad Bashir](https://github.com/MuhammadHammad001) | [#751](https://github.com/riscv/sail-riscv/pull/751) |
 | Mutable XLEN |  | [Prashanth Mundkur](https://github.com/pmundkur) |  |
-
-## Unratified Extensions
-| Feature| Extension Development Stage | Status | Developer | PR/Issue |
-| :--------- | :--------- | :--------: | :---------------------- | :------: |
-| Zvzip | Under Development | PR in review | [Ved Shanbhogue](https://github.com/ved-rivos) | [#1449](https://github.com/riscv/sail-riscv/pull/1449) |
-| Zvdot4a8i | Under Development | PR in review | [Nicolas Brunie](https://github.com/nibrunieAtSi5) | [#1495](https://github.com/riscv/sail-riscv/pull/1495) |
-| Smsdid | Under Development | PR in review | [@KotorinMinami](https://github.com/KotorinMinami) | [#1727](https://github.com/riscv/sail-riscv/pull/1727)
