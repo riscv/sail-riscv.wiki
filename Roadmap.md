@@ -10,11 +10,11 @@ The tests that are run in CI take up significant time, and are quite inefficient
 
 ## Benchmarking workflow
 
-It would be good to add a benchmarking workflow that runs either per-commit, or weekly, to track performance regressions.  This could build on https://github.com/riscv/sail-riscv/pull/1674 or start afresh.
+~~It would be good to add a benchmarking workflow that runs either per-commit, or weekly, to track performance regressions.  This could build on https://github.com/riscv/sail-riscv/pull/1674 or start afresh.~~
 
 ## Documentation 
 
-There needs to be some discussion around how the Sail model is integrated into the specification.  The upstream specification is considering the use of UDB to generate a page per-instruction section, where the Sail instruction semantics could be integrated.  Could the Sail instruction encoding diagrams also be integrated that way?  What about CSR encodings?  Addressing this would involve strategizing with UDB to figure out the best way and avoid duplicated effort.
+There needs to be some discussion around how the Sail model is used in documentation.  The upstream specification is considering the use of UDB to generate a page per-instruction appendix, where the Sail instruction semantics could be integrated.  Could the Sail instruction encoding diagrams also be integrated that way?  What about CSR encodings?  Addressing this would involve strategizing with UDB to figure out the best way and avoid duplicated effort.
 
 ## Improving GDB support
 
